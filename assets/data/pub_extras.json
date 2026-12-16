@@ -1,0 +1,434 @@
+{
+ "lab_members": [
+  "Muhammad Sohail",
+  "Muhammad Haris Yazdani",
+  "MH Yazdani",
+  "M Sohail",
+  "RTA Khan",
+  "HU Abdullah",
+  "YB Cheon"
+ ],
+ "papers": {
+  "anattentioncentrictransformernetworkforrealtimehumanactivityrecognition": {
+   "kind": "journal",
+   "link": "https://www.sciencedirect.com/science/article/pii/S002002552601203X",
+   "flags": [
+    "IF 6.0",
+    "Q1"
+   ],
+   "award": "",
+   "venue": "Information Sciences",
+   "details": ""
+  },
+  "explainableensemblelearningforhumanagepredictionfromanovelclinicalfullbodythermalimagingdataset": {
+   "kind": "journal",
+   "link": "https://www.mdpi.com/2077-0383/15/22/8785",
+   "flags": [
+    "IF 3.3",
+    "Q1"
+   ],
+   "award": "",
+   "venue": "Journal of Clinical Medicine",
+   "details": ""
+  },
+  "aunifieddeepsupervisednetworkforeffectiveanimalvoicerecognition": {
+   "kind": "journal",
+   "link": "https://www.techscience.com/CMES/online/detail/28201",
+   "flags": [
+    "IF 2.9",
+    "Q1"
+   ],
+   "award": "",
+   "venue": "Computer Modeling in Engineering & Sciences",
+   "details": ""
+  },
+  "aiotenableddualphaseframeworkforindustrialanomalydetectionandrecognition": {
+   "kind": "journal",
+   "link": "",
+   "flags": [
+    "IF 8.7",
+    "Q1"
+   ],
+   "award": "",
+   "venue": "IEEE Internet of Things Journal",
+   "details": ""
+  },
+  "edgenextattnalightweightattentionenhanceddeeplearningframeworkforfiredetectioninremotesensingimagery": {
+   "kind": "journal",
+   "link": "",
+   "flags": [
+    "IF 4.3",
+    "Q1"
+   ],
+   "award": "",
+   "venue": "Remote Sensing",
+   "details": ""
+  },
+  "adaptivedriverstatemonitoringwithtemporalreasoningandriskestimationforsafetransportation": {
+   "kind": "journal",
+   "link": "https://www.techscience.com/CMES/online/detail/27769",
+   "flags": [
+    "IF 2.9",
+    "Q1"
+   ],
+   "award": "",
+   "venue": "Computer Modeling in Engineering & Sciences",
+   "details": ""
+  },
+  "areviewofexplainablemachinelearninginmedicalthermographyforinterpretablethermalfeatureanalysisandbiomarkerdiscovery": {
+   "kind": "journal",
+   "link": "https://www.mdpi.com/2227-7390/14/10/1666",
+   "flags": [
+    "IF 2.3",
+    "Q1"
+   ],
+   "award": "",
+   "venue": "Mathematics",
+   "details": "p. 1666"
+  },
+  "calcnetanovelcrossmoduleattentionnetworkforefficientlandcoverclassification": {
+   "kind": "journal",
+   "link": "",
+   "flags": [
+    "IF 4.3",
+    "Q1"
+   ],
+   "award": "",
+   "venue": "Remote Sensing",
+   "details": "p. 1218"
+  },
+  "pseudolabelingdrivenrefinementofbenchmarkobjectdetectiondatasetsviaanalysisoflearningpatterns": {
+   "kind": "journal",
+   "link": "https://www.sciencedirect.com/science/article/pii/S0925231226004431",
+   "flags": [
+    "IF 6.5",
+    "Q1"
+   ],
+   "award": "",
+   "venue": "Neurocomputing",
+   "details": "p. 133046"
+  },
+  "deephybridnetworkwithadditiveattentionforaccuratepopulationforecasting": {
+   "kind": "journal",
+   "link": "",
+   "flags": [
+    "IF 2.5",
+    "Q3"
+   ],
+   "award": "",
+   "venue": "Soft Computing",
+   "details": "pp. 1–18"
+  },
+  "classincrementallearningnetworkforrealtimeanomalyrecognitioninsurveillanceenvironments": {
+   "kind": "journal",
+   "link": "https://www.sciencedirect.com/science/article/abs/pii/S0031320325007241",
+   "flags": [
+    "IF 7.5",
+    "Q1"
+   ],
+   "award": "",
+   "venue": "Pattern Recognition",
+   "details": "vol. 170, p. 112064"
+  },
+  "anoveldeeplearningframeworkforbatteryperformancepredictionovertheoperationallifespan": {
+   "kind": "journal",
+   "link": "https://www.sciencedirect.com/science/article/pii/S2352152X25040721",
+   "flags": [
+    "IF 9.8",
+    "Q1"
+   ],
+   "award": "",
+   "venue": "Journal of Energy Storage",
+   "details": "vol. 143, p. 119359"
+  },
+  "edgeassistedframeworkforinstantanomalydetectionandcloudbasedanomalyrecognitioninsmartsurveillance": {
+   "kind": "journal",
+   "link": "https://www.sciencedirect.com/science/article/abs/pii/S0952197625019384",
+   "flags": [
+    "IF 8.0",
+    "Q1"
+   ],
+   "award": "",
+   "venue": "Engineering Applications of Artificial Intelligence",
+   "details": "vol. 160, p. 111936"
+  },
+  "efnetcsmefficientnetwithamodifiedattentionmechanismforeffectivefiredetection": {
+   "kind": "journal",
+   "link": "",
+   "flags": [
+    "IF 7.6",
+    "Q1"
+   ],
+   "award": "",
+   "venue": "Knowledge-Based Systems",
+   "details": "vol. 329, p. 114353"
+  },
+  "dualstreamdeepattentionnetworksforannualpopulationprojection": {
+   "kind": "journal",
+   "link": "https://link.springer.com/article/10.1007/s10044-025-01451-8",
+   "flags": [
+    "IF 3.7",
+    "Q2"
+   ],
+   "award": "",
+   "venue": "Pattern Analysis and Applications",
+   "details": "vol. 28, no. 2, p. 71"
+  },
+  "optimizedcrossmoduleattentionnetworkanddatabaseforfiredetection": {
+   "kind": "journal",
+   "link": "https://www.sciencedirect.com/science/article/pii/S0031320324010240",
+   "flags": [
+    "IF 7.5",
+    "Q1"
+   ],
+   "award": "",
+   "venue": "Pattern Recognition",
+   "details": "vol. 161, p. 111273"
+  },
+  "amodifiedvisiontransformerarchitecturewithscratchlearningcapabilitiesforeffectivefiredetection": {
+   "kind": "journal",
+   "link": "https://www.sciencedirect.com/science/article/pii/S0957417424008017",
+   "flags": [
+    "IF 8.5",
+    "Q1"
+   ],
+   "award": "",
+   "venue": "Expert Systems with Applications",
+   "details": "vol. 252, p. 123935"
+  },
+  "anefficientdeeplearningarchitectureforeffectivefiredetectioninsmartsurveillance": {
+   "kind": "journal",
+   "link": "https://www.sciencedirect.com/science/article/pii/S0262885624000933",
+   "flags": [
+    "IF 4.7",
+    "Q1"
+   ],
+   "award": "",
+   "venue": "Image and Vision Computing",
+   "details": "vol. 145, p. 104989"
+  },
+  "aneffectiveattentionbasedcnnmodelforfiredetectioninadverseweatherconditions": {
+   "kind": "journal",
+   "link": "https://www.sciencedirect.com/science/article/pii/S0924271623002940",
+   "flags": [
+    "IF 12.7",
+    "Q1"
+   ],
+   "award": "",
+   "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+   "details": "vol. 206, pp. 335–346"
+  },
+  "amodifiedyolov5architectureforefficientfiredetectioninsmartcities": {
+   "kind": "journal",
+   "link": "https://www.sciencedirect.com/science/article/pii/S0957417423009673",
+   "flags": [
+    "IF 8.5",
+    "Q1"
+   ],
+   "award": "",
+   "venue": "Expert Systems with Applications",
+   "details": "vol. 231, p. 120465"
+  },
+  "fadsanintelligentfatigueandagedetectionsystem": {
+   "kind": "journal",
+   "link": "https://www.mdpi.com/2227-7390/11/5/1174",
+   "flags": [
+    "IF 2.4",
+    "Q1"
+   ],
+   "award": "",
+   "venue": "Mathematics",
+   "details": "vol. 11, no. 5, p. 1174"
+  },
+  "optimizeddualfireattentionnetworkandmediumscalefireclassificationbenchmark": {
+   "kind": "journal",
+   "link": "https://ieeexplore.ieee.org/abstract/document/9898909",
+   "flags": [
+    "IF 11.04",
+    "Q1"
+   ],
+   "award": "",
+   "venue": "IEEE Transactions on Image Processing",
+   "details": "vol. 31, pp. 6331–6343"
+  },
+  "towardssmarthomeautomationusingiotenablededgecomputingparadigm": {
+   "kind": "journal",
+   "link": "https://www.mdpi.com/1424-8220/21/14/4932",
+   "flags": [
+    "IF 3.27",
+    "Q1"
+   ],
+   "award": "",
+   "venue": "Sensors",
+   "details": "vol. 21, no. 14, p. 4932"
+  },
+  "adualstreamcnngrunetworkforanomalydetectioninindustrialrobots": {
+   "kind": "conference",
+   "link": "",
+   "flags": [],
+   "award": "",
+   "venue": "PHM Korea 2026",
+   "details": "The Westin Chosun Busan, Korea (Invited Speaker)"
+  },
+  "featureimportanceanddimensionalityreductionofbiomarkersforimprovedmodellearning": {
+   "kind": "conference",
+   "link": "https://etme2025.or.kr/best-presentation-award/",
+   "flags": [],
+   "award": "Best Presenter Award",
+   "venue": "The 3rd Emerging Technologies in Mechanical Engineering (ETME 2025)",
+   "details": ""
+  },
+  "analyzingcitylevelpopulationmovementinchinawithgraphneuralnetworks": {
+   "kind": "conference",
+   "link": "",
+   "flags": [],
+   "award": "",
+   "venue": "Korean Next Generation Computing Society Academic Conference 2025",
+   "details": ""
+  },
+  "semisupervisedlearningforaudiovisualanomalyrecognition": {
+   "kind": "conference",
+   "link": "",
+   "flags": [],
+   "award": "",
+   "venue": "Korean Next Generation Computing Society Academic Conference 2025",
+   "details": ""
+  },
+  "polynomialregressionmodelingforefficientpredictionofbatteryratecapability": {
+   "kind": "conference",
+   "link": "https://www.earticle.net/Article/A468803",
+   "flags": [],
+   "award": "",
+   "venue": "Korean Next Generation Computing Society Academic Conference 2024",
+   "details": ""
+  },
+  "amodifiedvisiontransformerbasedanomalyrecognitionusingaudiodata": {
+   "kind": "conference",
+   "link": "https://www.earticle.net/Article/A468796",
+   "flags": [],
+   "award": "",
+   "venue": "Korean Next Generation Computing Society Academic Conference 2024",
+   "details": ""
+  },
+  "featureimportanceanalysisforpopulationprojection": {
+   "kind": "conference",
+   "link": "http://www.icngc.org/bbs/content.php?co_id=program",
+   "flags": [],
+   "award": "",
+   "venue": "The 10th International Conference on Next Generation Computing (ICNGC 2024)",
+   "details": "Holy Angel University, Angeles City, Philippines"
+  },
+  "improvingspeakerrecognitionwithparallelwavegan": {
+   "kind": "conference",
+   "link": "https://www.earticle.net/Article/A448175",
+   "flags": [],
+   "award": "",
+   "venue": "The 9th International Conference on Next Generation Computing (ICNGC 2023)",
+   "details": "Danang, Vietnam"
+  },
+  "datasetstandardizationforeffectivesolarpowerforecastingacomprehensiveanalysis": {
+   "kind": "conference",
+   "link": "https://www.earticle.net/Article/A448130",
+   "flags": [],
+   "award": "",
+   "venue": "The 9th International Conference on Next Generation Computing (ICNGC 2023)",
+   "details": "Danang, Vietnam"
+  },
+  "efficientfiredetectionwithsmartsurveillancesystems": {
+   "kind": "conference",
+   "link": "https://www.earticle.net/Article/A433523",
+   "flags": [],
+   "award": "Best Paper Award",
+   "venue": "Korea Next Generation Computing Society Spring Conference 2023",
+   "details": ""
+  },
+  "activelearningapproachfordataannotationandmodelperformanceenhancement": {
+   "kind": "conference",
+   "link": "https://www.earticle.net/Article/A412338",
+   "flags": [],
+   "award": "",
+   "venue": "Korea Next Generation Computing Society Spring Conference 2022",
+   "details": ""
+  },
+  "dualmodalitybasedanimalsspeciesrecognitionusingdeeplearningtechniques": {
+   "kind": "conference",
+   "link": "https://www.earticle.net/Article/A419763",
+   "flags": [],
+   "award": "Best Paper Award",
+   "venue": "Korea Next Generation Computing Society Conference 2022",
+   "details": ""
+  },
+  "asurveyofvideofiredetectiondatasets": {
+   "kind": "conference",
+   "link": "https://www.earticle.net/Article/A448016",
+   "flags": [],
+   "award": "",
+   "venue": "Korea Next Generation Computing Society Spring Conference 2021",
+   "details": ""
+  },
+  "alightweightdeeplearningmodelforearlyfiredetectionusinguavimagery": {
+   "kind": "conference",
+   "link": "https://www.earticle.net/Article/A448040",
+   "flags": [],
+   "award": "",
+   "venue": "Korea Next Generation Computing Society Spring Conference 2021",
+   "details": ""
+  },
+  "dermoscopycancerdetectionandclassificationusinggeometricfeaturebasedonresourceconstraintsdevicejetsonnano": {
+   "kind": "conference",
+   "link": "",
+   "flags": [],
+   "award": "",
+   "venue": "13th International Conference on Developments in eSystems Engineering (DeSE 2020)",
+   "details": ""
+  },
+  "raspberrypiassistedsafetysystemforelderlypeopleanapplicationofsmarthome": {
+   "kind": "conference",
+   "link": "https://ieeexplore.ieee.org/abstract/document/9283762/",
+   "flags": [],
+   "award": "",
+   "venue": "First International Conference of Smart Systems and Emerging Technologies (SMARTTECH 2020)",
+   "details": ""
+  },
+  "realtimeviolencedetectioninsurveillancevideosusingrpi": {
+   "kind": "conference",
+   "link": "",
+   "flags": [],
+   "award": "",
+   "venue": "The 5th International Conference on Next Generation Computing (ICNGC 2019)",
+   "details": ""
+  },
+  "realtimefacialemotionrecognitionandgenderclassificationforhumanrobotinteractionusingcnn": {
+   "kind": "conference",
+   "link": "",
+   "flags": [],
+   "award": "",
+   "venue": "The 5th International Conference on Next Generation Computing (ICNGC 2019)",
+   "details": ""
+  },
+  "efficientdeeplearningapproachforclassificationofpneumoniausingresourcesconstraintdevicesinhealthcare": {
+   "kind": "conference",
+   "link": "",
+   "flags": [],
+   "award": "",
+   "venue": "The 5th International Conference on Next Generation Computing (ICNGC 2019)",
+   "details": ""
+  },
+  "firedetectionwitheffectivevisiontransformers": {
+   "kind": "book",
+   "link": "https://www.earticle.net/Article/A402850",
+   "flags": [],
+   "award": "",
+   "venue": "The Korean Society of Next Generation Computing",
+   "details": "vol. 17, no. 5, pp. 21–30"
+  },
+  "lungnoduledetectionandclassificationusing2dand3dconvolutionneuralnetworkscnns": {
+   "kind": "book",
+   "link": "https://www.taylorfrancis.com/chapters/edit/10.1201/9781003097204-17/lung-nodule-detection-classification-using-2d-3d-convolution-neural-networks-cnns-hikmat-yar-naveed-abbas-tariq-sadad-sajid-iqbal",
+   "flags": [],
+   "award": "",
+   "venue": "Artificial Intelligence and Internet of Things (Book chapter, CRC Press)",
+   "details": "pp. 365–386"
+  }
+ }
+}
