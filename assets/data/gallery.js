@@ -1,6 +1,19 @@
 window.NIVAS = window.NIVAS || {};
 NIVAS.gallery = [
  {
+  "title": "PHM Conference (2026)",
+  "category": "Conference",
+  "date": "2026-06",
+  "location": "The Westin Josun Busan, Korea",
+  "description": "",
+  "photos": [
+   {
+    "src": "assets/gallery/202606-phm-conference-2026-1.jpg",
+    "thumb": "assets/gallery/202606-phm-conference-2026-1-thumb.jpg"
+   }
+  ]
+ },
+ {
   "title": "Smart & Soft Conference  (JEJU 2026)",
   "category": "Conference",
   "date": "2026-11",
