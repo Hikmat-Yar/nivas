@@ -127,20 +127,6 @@ NIVAS.collaborators = [
   "since": ""
  },
  {
-  "name": "Min Je Kim",
-  "position": "",
-  "institution": "Sejong University",
-  "department": "Intelligent Media Laboratory",
-  "city": "Seoul",
-  "country": "South Korea",
-  "lat": 37.5503,
-  "lng": 127.0731,
-  "area": "",
-  "type": "Academic",
-  "link": "",
-  "since": ""
- },
- {
   "name": "Noman Khan",
   "position": "",
   "institution": "Sejong University",
