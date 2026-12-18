@@ -1,0 +1,62 @@
+name: Add a collaborator
+description: Researcher or partner institute for the Collaborators page and map (or update one already there).
+title: "[Collaborator] "
+body:
+  - type: markdown
+    attributes:
+      value: "Write the name exactly as it appears on your papers, so joint publications are counted automatically. If the name already exists, the entry is updated."
+  - type: input
+    id: name
+    attributes:
+      label: Full name
+      placeholder: "Heung Soo Kim"
+    validations: {required: true}
+  - type: input
+    id: position
+    attributes:
+      label: Position
+      placeholder: "Professor"
+  - type: input
+    id: institution
+    attributes:
+      label: Institution
+      placeholder: "Dongguk University"
+    validations: {required: true}
+  - type: input
+    id: department
+    attributes:
+      label: Department / lab
+  - type: input
+    id: city
+    attributes:
+      label: City
+  - type: input
+    id: country
+    attributes:
+      label: Country
+      placeholder: "South Korea"
+    validations: {required: true}
+  - type: dropdown
+    id: ctype
+    attributes:
+      label: Type
+      options: [University / academic, Research institute, Industry, Hospital / medical, Government]
+  - type: input
+    id: area
+    attributes:
+      label: Research area
+  - type: input
+    id: link
+    attributes:
+      label: Profile or website link
+  - type: input
+    id: loc
+    attributes:
+      label: Map location (latitude, longitude)
+      description: "Optional. In Google Maps, right-click the institute and click the numbers to copy them. If empty, the marker is placed in the middle of the country."
+      placeholder: "37.5582, 127.0002"
+  - type: input
+    id: since
+    attributes:
+      label: Collaboration since (year)
+      description: Optional; otherwise taken from your first joint paper

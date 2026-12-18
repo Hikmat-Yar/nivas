@@ -1,0 +1,53 @@
+name: Add an award or activity
+description: Award, honor, invited talk, scholarship, research project, editorial or reviewing service.
+title: "[Award] "
+body:
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options: [Award, Honor, Invited talk, Scholarship, Research project / grant, Editorial / reviewing service, Other]
+    validations: {required: true}
+  - type: input
+    id: title
+    attributes:
+      label: Title
+      placeholder: "Best Paper Award"
+    validations: {required: true}
+  - type: input
+    id: org
+    attributes:
+      label: Organization / event
+      placeholder: "PHM Korea 2026, Busan"
+  - type: input
+    id: date
+    attributes:
+      label: Date (YYYY-MM)
+      placeholder: "2026-12"
+    validations: {required: true}
+  - type: input
+    id: recipient
+    attributes:
+      label: Recipient
+      description: Leave empty if it is yours; or write a student's name
+      placeholder: "Prof. Hikmat Yar"
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: "e.g. the paper or talk title, project period and funding agency"
+  - type: input
+    id: link
+    attributes:
+      label: Link
+  - type: textarea
+    id: photos
+    attributes:
+      label: Photos
+      description: "Optional: drag and drop photos of the award or ceremony here. They are also added to the Gallery."
+  - type: checkboxes
+    id: news
+    attributes:
+      label: News
+      options:
+        - label: Also announce this on the News page

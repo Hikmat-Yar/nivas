@@ -1,0 +1,84 @@
+name: Add a paper
+description: Add a journal article, conference paper or book chapter to the website (or update one already there).
+title: "[Paper] "
+body:
+  - type: markdown
+    attributes:
+      value: "Fill in what you have and click **Create**. If a paper with exactly the same title already exists, it is updated. Optional fields can be left empty."
+  - type: dropdown
+    id: type
+    attributes:
+      label: Paper type
+      options: [Journal article, Conference paper, Book chapter]
+    validations: {required: true}
+  - type: dropdown
+    id: status
+    attributes:
+      label: Status
+      options: [Published, Accepted, Under review]
+    validations: {required: true}
+  - type: input
+    id: title
+    attributes:
+      label: Paper title
+    validations: {required: true}
+  - type: textarea
+    id: authors
+    attributes:
+      label: Authors
+      description: "Full names in order, separated by commas, e.g. Hikmat Yar, Muhammad Haris Yazdani, Heung Soo Kim"
+    validations: {required: true}
+  - type: input
+    id: venue
+    attributes:
+      label: Journal / conference / book name
+      placeholder: "e.g. Engineering Applications of Artificial Intelligence"
+    validations: {required: true}
+  - type: input
+    id: year
+    attributes:
+      label: Year
+      placeholder: "2026"
+  - type: input
+    id: details
+    attributes:
+      label: Volume, issue, pages / article number
+      placeholder: "vol. 160, p. 111936"
+  - type: input
+    id: if
+    attributes:
+      label: Impact factor
+      description: Journals only
+      placeholder: "8.0"
+  - type: dropdown
+    id: quartile
+    attributes:
+      label: Quartile
+      options: [Not applicable, Q1, Q2, Q3, Q4]
+  - type: dropdown
+    id: indexing
+    attributes:
+      label: Indexing
+      options: [Not applicable, SCIE, SCI, SSCI, ESCI, Scopus, EI, KCI, Other]
+  - type: input
+    id: location
+    attributes:
+      label: Conference location and date
+      description: Conferences only
+      placeholder: "Busan, Korea, June 2026"
+  - type: input
+    id: award
+    attributes:
+      label: Award for this paper
+      placeholder: "Best Paper Award"
+  - type: input
+    id: link
+    attributes:
+      label: DOI or link
+      placeholder: "10.1016/j.engappai.2025.111936  or  https://..."
+  - type: checkboxes
+    id: news
+    attributes:
+      label: News
+      options:
+        - label: Also announce this paper on the News page

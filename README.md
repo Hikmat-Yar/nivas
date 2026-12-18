@@ -1,43 +1,33 @@
 # NIVAS Lab Homepage — Prof. Hikmat Yar, Dongguk University
 
-Static website for the Next-generation Intelligence, Vision and Autonomous Systems Laboratory (NIVAS Lab). Plain HTML/CSS, no build step needed.
+Website: https://nivas.dgu.ac.kr  ·  Manage page: https://nivas.dgu.ac.kr/manage.html
 
-## Publish on GitHub Pages
+## Everyday use (no code)
 
-1. Create a repository on GitHub:
-   - `<your-id>.github.io` → the site will be at `https://<your-id>.github.io/`
-   - any other name (e.g. `ivp-lab`) → the site will be at `https://<your-id>.github.io/ivp-lab/`
-2. Upload **all files in this folder** (including `.nojekyll` and the `assets/` folder) to the repository root.
-3. Open **Settings → Pages**, set *Source* to **Deploy from a branch**, branch **main**, folder **/ (root)**, then Save.
-4. Wait 1–2 minutes and open the URL.
+Open **manage.html** on the website and use the buttons:
 
-## Editing
-
-| What | Where |
+| To do this | Use |
 |---|---|
-| Pages | `index.html`, `professor.html`, `members.html`, `research.html`, `publications.html`, `news.html`, `contact.html` |
-| Colors, fonts, layout | `assets/css/style.css` (colors at the top under `:root`) |
-| Photos | `assets/img/` (600×750 px JPG recommended; keep the same file names to swap a photo) |
+| Add a paper not on Google Scholar (journal / conference / book chapter, with IF, quartile, indexing) | **Add paper** form |
+| Add an award, honor, invited talk, scholarship, project or service | **Add award / activity** form |
+| Add a collaborator (shown on the Collaborators page and map) | **Add collaborator** form |
+| Add photos (conference, seminar, workshop, award ceremony, lab event) | **Add photos** form — drag and drop pictures |
+| Post a news item | **Add news** form |
+| Hide a wrong paper or remove an item | **Remove / hide item** form |
+| Approve Google Scholar changes | **Review pending updates** → *Merge* (agree) or *Close* (disagree) |
 
-To add a publication, copy an existing `<li>…</li>` in `publications.html` and edit it.
-To add a member, copy a `<div class="member-card">…</div>` block in `members.html`.
+A submitted form is applied automatically and the website updates in about 2 minutes. Only forms created by the
+repository owner change the website. Submitting a paper or collaborator with an existing title/name updates it.
 
-## Automatic Google Scholar metrics
+## How it works
 
-`.github/workflows/update-scholar.yml` runs every day (03:17 Korea time) and can also be run by hand.
-It runs `scripts/update_scholar.py`, which reads the Google Scholar profile `a98oUrsAAAAJ`, and when the
-numbers have changed it updates:
+- Content lives in `assets/data/*.js` (papers, scholar, awards, news, collaborators, gallery, settings); photos are in `assets/gallery/` and is shown by `assets/js/site.js`.
+- `.github/workflows/update-scholar.yml` checks Google Scholar every night (03:17 KST) via SerpAPI
+  (secret `SERPAPI_KEY`) and opens a pull request when something changed. Merging it publishes the update.
+- `.github/workflows/content-manager.yml` applies the forms in `.github/ISSUE_TEMPLATE/` using `scripts/content.py`.
 
-- `assets/data/scholar.json` (citations, h-index, i10-index, "since" values and citations per year)
-- every HTML element marked `data-scholar="..."` (home page stats, professor biography)
+## One-time settings
 
-then commits and pushes, which republishes the site.
-
-**Run it by hand:** repository → **Actions** → *Update Google Scholar metrics* → **Run workflow**.
-
-**If Google Scholar blocks GitHub's servers** (the log says "HTTP 429" or "possible CAPTCHA"), add a
-SerpAPI key as a fallback: create a free account at serpapi.com, copy the API key, then in the repository go to
-**Settings → Secrets and variables → Actions → New repository secret**, name it `SERPAPI_KEY` and paste the key.
-
-To show a metric anywhere else, add an element such as `<span data-scholar="i10_index">17</span>`.
-Available keys: `citations`, `h_index`, `i10_index`, `citations_since`, `h_index_since`, `i10_index_since`, `updated`.
+- Settings → Actions → General → Workflow permissions: **Read and write permissions** and
+  **Allow GitHub Actions to create and approve pull requests**.
+- Settings → Secrets and variables → Actions: secret **SERPAPI_KEY**.

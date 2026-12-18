@@ -1,0 +1,44 @@
+name: Add photos to the Gallery
+description: Pictures from a conference, seminar, workshop, award ceremony or lab event.
+title: "[Photos] "
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Event title
+      placeholder: "PHM Korea 2026 – invited talk"
+    validations: {required: true}
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: [Conference, Seminar, Workshop, Invited talk, Award ceremony, Lab event, Visit / collaboration, Other]
+    validations: {required: true}
+  - type: input
+    id: date
+    attributes:
+      label: Date (YYYY-MM)
+      placeholder: "2026-06"
+    validations: {required: true}
+  - type: input
+    id: location
+    attributes:
+      label: Location
+      placeholder: "The Westin Chosun Busan, Korea"
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Optional short caption for the album
+  - type: textarea
+    id: photos
+    attributes:
+      label: Photos
+      description: "Drag and drop your photos (JPG or PNG) into this box, or click here and press Ctrl+V. Wait until each shows as ![image](...) before clicking Create. To add more photos to the same album later, use the same title and date."
+    validations: {required: true}
+  - type: checkboxes
+    id: news
+    attributes:
+      label: News
+      options:
+        - label: Also announce this on the News page

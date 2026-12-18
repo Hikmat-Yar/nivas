@@ -1,0 +1,16 @@
+name: Remove or hide an item
+description: Hide a paper (also a wrong one from Google Scholar) or remove an award, collaborator or news item.
+title: "[Remove] "
+body:
+  - type: dropdown
+    id: what
+    attributes:
+      label: What do you want to remove?
+      options: [Paper (hide from website), Award / activity, Collaborator, News item, Gallery album]
+    validations: {required: true}
+  - type: input
+    id: key
+    attributes:
+      label: Exact title or name
+      description: Copy it from the website
+    validations: {required: true}

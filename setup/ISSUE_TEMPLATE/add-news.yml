@@ -1,0 +1,25 @@
+name: Add news
+description: A short announcement for the News page and home page.
+title: "[News] "
+body:
+  - type: input
+    id: date
+    attributes:
+      label: Date (YYYY-MM)
+      placeholder: "2026-12"
+    validations: {required: true}
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options: [News, Publication, Award, New member, Talk, Project]
+  - type: textarea
+    id: text
+    attributes:
+      label: Text
+      placeholder: "Haroon Umer Abdullah joined the lab as an Integrated M.S./Ph.D. student."
+    validations: {required: true}
+  - type: input
+    id: link
+    attributes:
+      label: Link
