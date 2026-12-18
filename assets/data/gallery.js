@@ -10,6 +10,10 @@ NIVAS.gallery = [
    {
     "src": "assets/gallery/202611-smart-soft-2026-1.jpg",
     "thumb": "assets/gallery/202611-smart-soft-2026-1-thumb.jpg"
+   },
+   {
+    "src": "assets/gallery/202611-smart-soft-2026-1-1.jpg",
+    "thumb": "assets/gallery/202611-smart-soft-2026-1-1-thumb.jpg"
    }
   ]
  }
