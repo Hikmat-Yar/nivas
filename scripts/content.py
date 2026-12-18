@@ -265,20 +265,45 @@ HANDLERS = {"[Paper]": do_paper, "[Award]": do_award, "[Collaborator]": do_colla
             "[News]": do_news, "[Remove]": do_remove, "[Photos]": do_photos}
 
 
+def detect(title, fields):
+    """Which form was used: by the title tag, or else by the form's own field names (title may be edited)."""
+    handler = next((h for p, h in HANDLERS.items() if title.strip().startswith(p)), None)
+    if handler:
+        return handler
+    keys = {k.lower() for k in fields}
+    has = lambda *ks: all(any(x.startswith(k.lower()) for x in keys) for k in ks)
+    if has("What do you want to remove"):
+        return do_remove
+    if has("Paper type", "Paper title"):
+        return do_paper
+    if has("Event title", "Photos"):
+        return do_photos
+    if has("Full name", "Institution", "Country"):
+        return do_collaborator
+    if has("Type", "Title", "Date", "Recipient"):
+        return do_award
+    if has("Date", "Text") and not has("Title"):
+        return do_news
+    return None
+
+
 def main():
     title, body = os.environ.get("ISSUE_TITLE", ""), os.environ.get("ISSUE_BODY", "")
-    handler = next((h for p, h in HANDLERS.items() if title.strip().startswith(p)), None)
-    ok, msg = False, "This issue was not created from one of the website forms, so nothing was changed."
+    fields = parse(body)
+    handler = detect(title, fields)
+    ok = False
     if handler:
         try:
-            msg, ok = handler(parse(body)), True
+            msg, ok = handler(fields), True
         except Exception as ex:  # noqa: BLE001
-            msg = f"Nothing was changed: {ex} Please edit this issue's form values and create a new one."
-    with open(os.environ.get("RESULT_FILE", "result.md"), "w", encoding="utf-8") as fh:
-        fh.write(("✅ " if ok else "⚠️ ") + msg + ("\n\nThe website will show it in about 2 minutes." if ok else ""))
+            msg = f"Nothing was changed: {ex} Please fix it: create a new form, or edit this one and then click Close issue → Reopen issue."
+        with open(os.environ.get("RESULT_FILE", "result.md"), "w", encoding="utf-8") as fh:
+            fh.write(("✅ " if ok else "⚠️ ") + msg + ("\n\nThe website will show it in about 2 minutes." if ok else ""))
+    else:
+        msg = "Not a website form; nothing to do."
     gh = os.environ.get("GITHUB_OUTPUT")
     if gh:
-        open(gh, "a").write(f"ok={'true' if ok else 'false'}\n")
+        open(gh, "a").write(f"ok={'true' if ok else 'false'}\nform={'true' if handler else 'false'}\n")
     print(msg)
     return 0
 
