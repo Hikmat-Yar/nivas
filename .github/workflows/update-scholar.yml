@@ -3,11 +3,11 @@ name: Update Google Scholar metrics
 on:
   schedule:
     - cron: "17 18 * * *"   # every day at 03:17 Korea time (18:17 UTC)
-  workflow_dispatch:         # lets you run it by hand from the Actions tab
+  workflow_dispatch:         # run by hand: Actions → this workflow → Run workflow
 
 permissions:
   contents: write
-  pages: write
+  pull-requests: write
 
 concurrency:
   group: scholar-update
@@ -21,6 +21,20 @@ jobs:
         with:
           ref: main          # always use the latest files, even on a re-run
 
+      - name: One-time setup - install the website forms
+        run: |
+          if [ -d setup/ISSUE_TEMPLATE ]; then
+            mkdir -p .github/ISSUE_TEMPLATE
+            cp setup/ISSUE_TEMPLATE/* .github/ISSUE_TEMPLATE/
+            git rm -rq setup
+            git add .github/ISSUE_TEMPLATE
+            git config user.name  "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Install website forms"
+            git push origin HEAD:main
+            echo "Website forms installed."
+          fi
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -28,30 +42,44 @@ jobs:
       - name: Install dependencies
         run: pip install requests beautifulsoup4
 
-      - name: Fetch metrics and update pages
+      - name: Fetch Google Scholar
+        id: fetch
         env:
-          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}   # optional fallback, see README
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+          SUMMARY_FILE: ${{ runner.temp }}/summary.md
         run: python scripts/update_scholar.py
 
-      - name: Commit changes (only if the numbers changed)
-        id: commit
-        run: |
-          if git diff --quiet; then
-            echo "No changes."
-            echo "changed=false" >> "$GITHUB_OUTPUT"
-          else
-            git config user.name  "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add -A
-            git commit -m "Update Google Scholar metrics"
-            git pull --rebase -X theirs origin main || { git rebase --abort; git reset --hard origin/main; echo 'Newer files on main; next run will update.'; exit 0; }
-            git push
-            echo "changed=true" >> "$GITHUB_OUTPUT"
-          fi
-
-      - name: Rebuild GitHub Pages
-        if: steps.commit.outputs.changed == 'true'
-        continue-on-error: true
+      - name: Skip if you already disagreed with this exact update
+        id: check
+        if: steps.fetch.outputs.changed == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh api -X POST "repos/${{ github.repository }}/pages/builds"
+        run: |
+          if gh pr list --state closed --head scholar-update --limit 50 --json body,mergedAt \
+               --jq '.[] | select(.mergedAt == null) | .body' | grep -q "fingerprint: ${{ steps.fetch.outputs.fingerprint }}"; then
+            echo "You closed (disagreed with) this same update before; not asking again."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Ask for approval (pull request)
+        if: steps.fetch.outputs.changed == 'true' && steps.check.outputs.skip != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITLE: ${{ steps.fetch.outputs.title }}
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B scholar-update
+          git add assets/data/scholar.js
+          git commit -m "$TITLE"
+          git push -f origin scholar-update
+          num=$(gh pr list --state open --head scholar-update --json number --jq '.[0].number')
+          if [ -n "$num" ]; then
+            gh pr edit "$num" --title "$TITLE" --body-file "${{ runner.temp }}/summary.md"
+            echo "Updated the open approval request #$num"
+          else
+            gh pr create --base main --head scholar-update --title "$TITLE" \
+              --body-file "${{ runner.temp }}/summary.md" --assignee "${{ github.repository_owner }}"
+          fi
