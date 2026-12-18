@@ -1,4 +1,6 @@
 window.NIVAS = window.NIVAS || {};
 NIVAS.settings = {
- "hidden_titles": []
+ "hidden_titles": [
+  "Min Je Kim"
+ ]
 };
