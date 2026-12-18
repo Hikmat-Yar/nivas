@@ -2,7 +2,7 @@ name: Website forms
 
 on:
   issues:
-    types: [opened]
+    types: [opened, reopened]
 
 permissions:
   contents: write
@@ -15,8 +15,8 @@ concurrency:
 
 jobs:
   apply:
-    # only forms submitted by the repository owner change the website
-    if: github.event.issue.user.login == github.repository_owner && (startsWith(github.event.issue.title, '[Paper]') || startsWith(github.event.issue.title, '[Award]') || startsWith(github.event.issue.title, '[Collaborator]') || startsWith(github.event.issue.title, '[News]') || startsWith(github.event.issue.title, '[Remove]') || startsWith(github.event.issue.title, '[Photos]'))
+    # only forms submitted by the repository owner change the website (any title is fine)
+    if: github.event.issue.user.login == github.repository_owner
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -53,6 +53,7 @@ jobs:
           gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
 
       - name: Reply on the form
+        if: steps.apply.outputs.form == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
