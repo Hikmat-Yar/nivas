@@ -1,6 +1,19 @@
 window.NIVAS = window.NIVAS || {};
 NIVAS.gallery = [
  {
+  "title": "InnoCORE Wrokshop for InnoCORE Fellows",
+  "category": "Conference",
+  "date": "2026-06",
+  "location": "Korea Advanced Institute of Science & Technology (KAIST), Daejeon",
+  "description": "",
+  "photos": [
+   {
+    "src": "assets/gallery/202606-innocore-wrokshop-for-innocore-fellows-1.jpg",
+    "thumb": "assets/gallery/202606-innocore-wrokshop-for-innocore-fellows-1-thumb.jpg"
+   }
+  ]
+ },
+ {
   "title": "Invited Speaker Award",
   "category": "Award ceremony",
   "date": "2026-06",
