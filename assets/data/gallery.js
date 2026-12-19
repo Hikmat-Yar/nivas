@@ -1,6 +1,19 @@
 window.NIVAS = window.NIVAS || {};
 NIVAS.gallery = [
  {
+  "title": "KSME Conference (JEJU 2026)",
+  "category": "Conference",
+  "date": "2026-05",
+  "location": "Sono Calm Yeosu, Korea",
+  "description": "",
+  "photos": [
+   {
+    "src": "assets/gallery/202605-ksme-conference-jeju-2026-1.jpg",
+    "thumb": "assets/gallery/202605-ksme-conference-jeju-2026-1-thumb.jpg"
+   }
+  ]
+ },
+ {
   "title": "InnoCORE Wrokshop for InnoCORE Fellows",
   "category": "Workshop",
   "date": "2025-10",
