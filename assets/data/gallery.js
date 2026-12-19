@@ -1,6 +1,19 @@
 window.NIVAS = window.NIVAS || {};
 NIVAS.gallery = [
  {
+  "title": "FAIREEH Workshop (2026)",
+  "category": "Conference",
+  "date": "2026-12",
+  "location": "Sejong University, Seoul, Korea",
+  "description": "",
+  "photos": [
+   {
+    "src": "assets/gallery/202612-faireeh-workshop-2026-1.jpg",
+    "thumb": "assets/gallery/202612-faireeh-workshop-2026-1-thumb.jpg"
+   }
+  ]
+ },
+ {
   "title": "InnoCORE Wrokshop for InnoCORE Fellows",
   "category": "Conference",
   "date": "2026-06",
