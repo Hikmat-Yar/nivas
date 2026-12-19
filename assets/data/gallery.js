@@ -1,6 +1,19 @@
 window.NIVAS = window.NIVAS || {};
 NIVAS.gallery = [
  {
+  "title": "Session Chair ETME Conference (2026)",
+  "category": "Award ceremony",
+  "date": "2025-12",
+  "location": "High1 Grand Hotel Convention Tower (Kangwonland), Jeongseon, Korea",
+  "description": "",
+  "photos": [
+   {
+    "src": "assets/gallery/202512-session-chair-etme-conference-2026-1.jpg",
+    "thumb": "assets/gallery/202512-session-chair-etme-conference-2026-1-thumb.jpg"
+   }
+  ]
+ },
+ {
   "title": "FAIREEH Workshop (2026)",
   "category": "Conference",
   "date": "2026-12",
