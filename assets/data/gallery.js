@@ -1,6 +1,19 @@
 window.NIVAS = window.NIVAS || {};
 NIVAS.gallery = [
  {
+  "title": "Invited Speaker Award",
+  "category": "Award ceremony",
+  "date": "2026-06",
+  "location": "PHM Conference (2026)",
+  "description": "",
+  "photos": [
+   {
+    "src": "assets/gallery/202606-invited-speaker-award-1.jpg",
+    "thumb": "assets/gallery/202606-invited-speaker-award-1-thumb.jpg"
+   }
+  ]
+ },
+ {
   "title": "PHM Conference (2026)",
   "category": "Conference",
   "date": "2026-06",

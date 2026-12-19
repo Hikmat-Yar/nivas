@@ -2,6 +2,15 @@ window.NIVAS = window.NIVAS || {};
 NIVAS.awards = [
  {
   "date": "2026-06",
+  "category": "Award",
+  "title": "Invited Speaker Award",
+  "org": "PHM Conference (2026)",
+  "description": "",
+  "recipient": "Prof. Hikmat Yar",
+  "link": ""
+ },
+ {
+  "date": "2026-06",
   "category": "Invited talk",
   "title": "Invited Speaker",
   "org": "PHM Korea 2026, The Westin Chosun Busan",
