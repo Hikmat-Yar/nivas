@@ -14,19 +14,6 @@ NIVAS.gallery = [
   ]
  },
  {
-  "title": "InnoCORE Wrokshop for InnoCORE Fellows",
-  "category": "Workshop",
-  "date": "2025-10",
-  "location": "Korea Advanced Institute of Science & Technology (KAIST), Daejeon",
-  "description": "",
-  "photos": [
-   {
-    "src": "assets/gallery/202510-innocore-wrokshop-for-innocore-fellows-1.jpg",
-    "thumb": "assets/gallery/202510-innocore-wrokshop-for-innocore-fellows-1-thumb.jpg"
-   }
-  ]
- },
- {
   "title": "Session Chair ETME Conference (2026)",
   "category": "Award ceremony",
   "date": "2025-12",
@@ -49,19 +36,6 @@ NIVAS.gallery = [
    {
     "src": "assets/gallery/202612-faireeh-workshop-2026-1.jpg",
     "thumb": "assets/gallery/202612-faireeh-workshop-2026-1-thumb.jpg"
-   }
-  ]
- },
- {
-  "title": "InnoCORE Wrokshop for InnoCORE Fellows",
-  "category": "Conference",
-  "date": "2026-06",
-  "location": "Korea Advanced Institute of Science & Technology (KAIST), Daejeon",
-  "description": "",
-  "photos": [
-   {
-    "src": "assets/gallery/202606-innocore-wrokshop-for-innocore-fellows-1.jpg",
-    "thumb": "assets/gallery/202606-innocore-wrokshop-for-innocore-fellows-1-thumb.jpg"
    }
   ]
  },
