@@ -1,15 +1,6 @@
 window.NIVAS = window.NIVAS || {};
 NIVAS.awards = [
  {
-  "date": "2025-12",
-  "category": "Honor",
-  "title": "Session Chair ETME Conference (2026)",
-  "org": "High1 Grand Hotel Convention Tower (Kangwonland), Jeongseon, Korea",
-  "description": "",
-  "recipient": "Prof. Hikmat Yar",
-  "link": ""
- },
- {
   "date": "2026-06",
   "category": "Award",
   "title": "Invited Speaker Award",
