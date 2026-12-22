@@ -1,7 +1,7 @@
 window.NIVAS = window.NIVAS || {};
 NIVAS.scholar = {
- "citations": 1091,
- "citations_since": 1086,
+ "citations": 1096,
+ "citations_since": 1091,
  "h_index": 13,
  "h_index_since": 13,
  "i10_index": 17,
@@ -12,7 +12,7 @@ NIVAS.scholar = {
   "2023": 133,
   "2024": 196,
   "2025": 327,
-  "2026": 328
+  "2026": 330
  },
  "articles": [
   {
@@ -180,7 +180,7 @@ NIVAS.scholar = {
    "authors": "H Yar, ZA Khan, T Hussain, SW Baik",
    "venue": "Expert Systems with Applications 252, 123935, 2024",
    "year": "2024",
-   "cited_by": 51,
+   "cited_by": 52,
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a98oUrsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=a98oUrsAAAAJ:GnPB-g6toBAC"
   },
   {
@@ -188,7 +188,7 @@ NIVAS.scholar = {
    "authors": "H Yar, ZA Khan, I Rida, W Ullah, MJ Kim, SW Baik",
    "venue": "Image and Vision Computing 145, 104989, 2024",
    "year": "2024",
-   "cited_by": 81,
+   "cited_by": 83,
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a98oUrsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=a98oUrsAAAAJ:BqipwSGYUEgC"
   },
   {
@@ -228,7 +228,7 @@ NIVAS.scholar = {
    "authors": "H Yar, ZA Khan, FUM Ullah, W Ullah, SW Baik",
    "venue": "Expert Systems with Applications 231, 120465, 2023",
    "year": "2023",
-   "cited_by": 177,
+   "cited_by": 178,
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a98oUrsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=a98oUrsAAAAJ:R3hNpaxXUhUC"
   },
   {
@@ -236,7 +236,7 @@ NIVAS.scholar = {
    "authors": "M Hijji, H Yar, FUM Ullah, MM Alwakeel, R Harrabi, F Aradah, FA Cheikh, ...",
    "venue": "Mathematics 11 (5), 1174, 2023",
    "year": "2023",
-   "cited_by": 11,
+   "cited_by": 12,
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a98oUrsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=a98oUrsAAAAJ:blknAaTinKkC"
   },
   {
