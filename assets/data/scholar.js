@@ -1,7 +1,7 @@
 window.NIVAS = window.NIVAS || {};
 NIVAS.scholar = {
- "citations": 1085,
- "citations_since": 1080,
+ "citations": 1091,
+ "citations_since": 1086,
  "h_index": 13,
  "h_index_since": 13,
  "i10_index": 17,
@@ -10,9 +10,9 @@ NIVAS.scholar = {
   "2021": 17,
   "2022": 74,
   "2023": 133,
-  "2024": 195,
-  "2025": 328,
-  "2026": 322
+  "2024": 196,
+  "2025": 327,
+  "2026": 328
  },
  "articles": [
   {
@@ -32,7 +32,7 @@ NIVAS.scholar = {
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a98oUrsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=a98oUrsAAAAJ:a0OBvERweLwC"
   },
   {
-   "title": "AIoT-Enabled Dual-Phase Framework for Industrial Anomaly Detection and Recognition",
+   "title": "AIoT-Enabled dual-phase framework for industrial anomaly detection and recognition",
    "authors": "A Hussain, ZA Khan, H Yar, SW Baik",
    "venue": "IEEE Internet of Things Journal, 2026",
    "year": "2026",
@@ -188,7 +188,7 @@ NIVAS.scholar = {
    "authors": "H Yar, ZA Khan, I Rida, W Ullah, MJ Kim, SW Baik",
    "venue": "Image and Vision Computing 145, 104989, 2024",
    "year": "2024",
-   "cited_by": 79,
+   "cited_by": 81,
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a98oUrsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=a98oUrsAAAAJ:BqipwSGYUEgC"
   },
   {
@@ -220,7 +220,7 @@ NIVAS.scholar = {
    "authors": "H Yar, W Ullah, ZA Khan, SW Baik",
    "venue": "ISPRS Journal of Photogrammetry and Remote Sensing 206, 335-346, 2023",
    "year": "2023",
-   "cited_by": 85,
+   "cited_by": 86,
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a98oUrsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=a98oUrsAAAAJ:bEWYMUwI8FkC"
   },
   {
@@ -228,7 +228,7 @@ NIVAS.scholar = {
    "authors": "H Yar, ZA Khan, FUM Ullah, W Ullah, SW Baik",
    "venue": "Expert Systems with Applications 231, 120465, 2023",
    "year": "2023",
-   "cited_by": 176,
+   "cited_by": 177,
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a98oUrsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=a98oUrsAAAAJ:R3hNpaxXUhUC"
   },
   {
@@ -252,7 +252,7 @@ NIVAS.scholar = {
    "authors": "H Yar, T Hussain, M Agarwal, ZA Khan, SK Gupta, SW Baik",
    "venue": "IEEE Transactions on Image Processing 31, 6331-6343, 2022",
    "year": "2022",
-   "cited_by": 144,
+   "cited_by": 145,
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a98oUrsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=a98oUrsAAAAJ:_Qo2XoVZTnwC"
   },
   {
@@ -292,7 +292,7 @@ NIVAS.scholar = {
    "authors": "H Yar, AS Imran, ZA Khan, M Sajjad, Z Kastrati",
    "venue": "Sensors 21 (14), 4932, 2021",
    "year": "2021",
-   "cited_by": 314,
+   "cited_by": 315,
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a98oUrsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=a98oUrsAAAAJ:TQgYirikUcIC"
   },
   {
@@ -336,6 +336,6 @@ NIVAS.scholar = {
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a98oUrsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=a98oUrsAAAAJ:TFP_iSt0sucC"
   }
  ],
- "updated": "2026-12-18",
+ "updated": "2026-12-22",
  "scholar_id": "a98oUrsAAAAJ"
 };
