@@ -1,7 +1,7 @@
 window.NIVAS = window.NIVAS || {};
 NIVAS.scholar = {
- "citations": 1096,
- "citations_since": 1091,
+ "citations": 1099,
+ "citations_since": 1094,
  "h_index": 13,
  "h_index_since": 13,
  "i10_index": 17,
@@ -12,7 +12,7 @@ NIVAS.scholar = {
   "2023": 133,
   "2024": 196,
   "2025": 327,
-  "2026": 330
+  "2026": 333
  },
  "articles": [
   {
@@ -220,7 +220,7 @@ NIVAS.scholar = {
    "authors": "H Yar, W Ullah, ZA Khan, SW Baik",
    "venue": "ISPRS Journal of Photogrammetry and Remote Sensing 206, 335-346, 2023",
    "year": "2023",
-   "cited_by": 86,
+   "cited_by": 87,
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a98oUrsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=a98oUrsAAAAJ:bEWYMUwI8FkC"
   },
   {
@@ -292,7 +292,7 @@ NIVAS.scholar = {
    "authors": "H Yar, AS Imran, ZA Khan, M Sajjad, Z Kastrati",
    "venue": "Sensors 21 (14), 4932, 2021",
    "year": "2021",
-   "cited_by": 315,
+   "cited_by": 317,
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a98oUrsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=a98oUrsAAAAJ:TQgYirikUcIC"
   },
   {
@@ -336,6 +336,6 @@ NIVAS.scholar = {
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a98oUrsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=a98oUrsAAAAJ:TFP_iSt0sucC"
   }
  ],
- "updated": "2026-12-22",
+ "updated": "2026-12-25",
  "scholar_id": "a98oUrsAAAAJ"
 };
