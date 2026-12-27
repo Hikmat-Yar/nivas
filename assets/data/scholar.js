@@ -1,7 +1,7 @@
 window.NIVAS = window.NIVAS || {};
 NIVAS.scholar = {
- "citations": 1099,
- "citations_since": 1094,
+ "citations": 1101,
+ "citations_since": 1096,
  "h_index": 13,
  "h_index_since": 13,
  "i10_index": 17,
@@ -12,7 +12,7 @@ NIVAS.scholar = {
   "2023": 133,
   "2024": 196,
   "2025": 327,
-  "2026": 333
+  "2026": 334
  },
  "articles": [
   {
@@ -98,7 +98,7 @@ NIVAS.scholar = {
   {
    "title": "A unified deep supervised network for effective animal voice recognition",
    "authors": "H Yar, ZA Khan, SU Khan, H Khan, SW Baik",
-   "venue": "CMES-Computer Modeling in Engineering & Sciences 148 (3), 2026",
+   "venue": "CMES-Computer Modeling in Engineering and Sciences 148 (3), 2026",
    "year": "2026",
    "cited_by": 0,
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a98oUrsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=a98oUrsAAAAJ:yD5IFk8b50cC"
@@ -180,7 +180,7 @@ NIVAS.scholar = {
    "authors": "H Yar, ZA Khan, T Hussain, SW Baik",
    "venue": "Expert Systems with Applications 252, 123935, 2024",
    "year": "2024",
-   "cited_by": 52,
+   "cited_by": 53,
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a98oUrsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=a98oUrsAAAAJ:GnPB-g6toBAC"
   },
   {
@@ -244,7 +244,7 @@ NIVAS.scholar = {
    "authors": "MJ Kim, T Hussain, W Ullah, H Yar, MY Lee, M Sajjad, SW Baik",
    "venue": "한국차세대컴퓨팅학회 학술대회, 153-156, 2022",
    "year": "2022",
-   "cited_by": 0,
+   "cited_by": 1,
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a98oUrsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=a98oUrsAAAAJ:4DMP91E08xMC"
   },
   {
@@ -336,6 +336,6 @@ NIVAS.scholar = {
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a98oUrsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=a98oUrsAAAAJ:TFP_iSt0sucC"
   }
  ],
- "updated": "2026-12-25",
+ "updated": "2026-12-27",
  "scholar_id": "a98oUrsAAAAJ"
 };
