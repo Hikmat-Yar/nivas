@@ -1,7 +1,7 @@
 window.NIVAS = window.NIVAS || {};
 NIVAS.scholar = {
- "citations": 1101,
- "citations_since": 1096,
+ "citations": 1102,
+ "citations_since": 1097,
  "h_index": 13,
  "h_index_since": 13,
  "i10_index": 17,
@@ -12,7 +12,7 @@ NIVAS.scholar = {
   "2023": 133,
   "2024": 196,
   "2025": 327,
-  "2026": 334
+  "2026": 335
  },
  "articles": [
   {
@@ -28,7 +28,7 @@ NIVAS.scholar = {
    "authors": "T Khan, H Yar, W Jiang, HS Kim, C Choi",
    "venue": "Information Sciences, 124272, 2026",
    "year": "2026",
-   "cited_by": 0,
+   "cited_by": 1,
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a98oUrsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=a98oUrsAAAAJ:a0OBvERweLwC"
   },
   {
@@ -336,6 +336,6 @@ NIVAS.scholar = {
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a98oUrsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=a98oUrsAAAAJ:TFP_iSt0sucC"
   }
  ],
- "updated": "2026-12-27",
+ "updated": "2026-12-29",
  "scholar_id": "a98oUrsAAAAJ"
 };
