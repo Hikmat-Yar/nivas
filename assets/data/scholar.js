@@ -1,7 +1,7 @@
 window.NIVAS = window.NIVAS || {};
 NIVAS.scholar = {
- "citations": 1100,
- "citations_since": 1095,
+ "citations": 1101,
+ "citations_since": 1096,
  "h_index": 13,
  "h_index_since": 13,
  "i10_index": 17,
@@ -12,7 +12,7 @@ NIVAS.scholar = {
   "2023": 133,
   "2024": 196,
   "2025": 327,
-  "2026": 334
+  "2026": 335
  },
  "articles": [
   {
@@ -44,7 +44,7 @@ NIVAS.scholar = {
    "authors": "H Yar, NA Shah, W Jiang, NS Alghamdi, HS Kim",
    "venue": "Remote Sensing 18 (16), 2706, 2026",
    "year": "2026",
-   "cited_by": 0,
+   "cited_by": 1,
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a98oUrsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=a98oUrsAAAAJ:4OULZ7Gr8RgC"
   },
   {
@@ -252,7 +252,7 @@ NIVAS.scholar = {
    "authors": "H Yar, T Hussain, M Agarwal, ZA Khan, SK Gupta, SW Baik",
    "venue": "IEEE Transactions on Image Processing 31, 6331-6343, 2022",
    "year": "2022",
-   "cited_by": 144,
+   "cited_by": 143,
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a98oUrsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=a98oUrsAAAAJ:_Qo2XoVZTnwC"
   },
   {
@@ -292,7 +292,7 @@ NIVAS.scholar = {
    "authors": "H Yar, AS Imran, ZA Khan, M Sajjad, Z Kastrati",
    "venue": "Sensors 21 (14), 4932, 2021",
    "year": "2021",
-   "cited_by": 318,
+   "cited_by": 319,
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a98oUrsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=a98oUrsAAAAJ:TQgYirikUcIC"
   },
   {
@@ -336,6 +336,6 @@ NIVAS.scholar = {
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a98oUrsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=a98oUrsAAAAJ:TFP_iSt0sucC"
   }
  ],
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "scholar_id": "a98oUrsAAAAJ"
 };
