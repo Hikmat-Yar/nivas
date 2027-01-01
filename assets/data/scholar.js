@@ -1,7 +1,7 @@
 window.NIVAS = window.NIVAS || {};
 NIVAS.scholar = {
- "citations": 1102,
- "citations_since": 1097,
+ "citations": 1100,
+ "citations_since": 1095,
  "h_index": 13,
  "h_index_since": 13,
  "i10_index": 17,
@@ -12,7 +12,7 @@ NIVAS.scholar = {
   "2023": 133,
   "2024": 196,
   "2025": 327,
-  "2026": 335
+  "2026": 334
  },
  "articles": [
   {
@@ -156,7 +156,7 @@ NIVAS.scholar = {
    "authors": "ZA Khan, FUM Ullah, H Yar, W Ullah, N Khan, MJ Kim, SW Baik",
    "venue": "Pattern Recognition 161, 111273, 2025",
    "year": "2025",
-   "cited_by": 35,
+   "cited_by": 34,
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a98oUrsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=a98oUrsAAAAJ:RYcK_YlVTxYC"
   },
   {
@@ -220,7 +220,7 @@ NIVAS.scholar = {
    "authors": "H Yar, W Ullah, ZA Khan, SW Baik",
    "venue": "ISPRS Journal of Photogrammetry and Remote Sensing 206, 335-346, 2023",
    "year": "2023",
-   "cited_by": 87,
+   "cited_by": 86,
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a98oUrsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=a98oUrsAAAAJ:bEWYMUwI8FkC"
   },
   {
@@ -252,7 +252,7 @@ NIVAS.scholar = {
    "authors": "H Yar, T Hussain, M Agarwal, ZA Khan, SK Gupta, SW Baik",
    "venue": "IEEE Transactions on Image Processing 31, 6331-6343, 2022",
    "year": "2022",
-   "cited_by": 145,
+   "cited_by": 144,
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a98oUrsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=a98oUrsAAAAJ:_Qo2XoVZTnwC"
   },
   {
@@ -292,7 +292,7 @@ NIVAS.scholar = {
    "authors": "H Yar, AS Imran, ZA Khan, M Sajjad, Z Kastrati",
    "venue": "Sensors 21 (14), 4932, 2021",
    "year": "2021",
-   "cited_by": 317,
+   "cited_by": 318,
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a98oUrsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=a98oUrsAAAAJ:TQgYirikUcIC"
   },
   {
@@ -336,6 +336,6 @@ NIVAS.scholar = {
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a98oUrsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=a98oUrsAAAAJ:TFP_iSt0sucC"
   }
  ],
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "scholar_id": "a98oUrsAAAAJ"
 };
